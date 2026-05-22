@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+
+# Temp ACMI extractions
+acmi_temp1/
+acmi_temp2/
+acmi_temp3/
+
+# Large binary directories (Unreal Engine viewers, >100MB files)
+AIP_LIB/Windows/
+Windows_Low/
+
+# Large video/media files
+*.mp4
+
+# Visual Studio
+.vs/
+*.suo
+*.db
+*.user
+x64/
+Debug/
+Release/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
